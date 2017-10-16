@@ -1,1 +1,1 @@
-Welcome to the LAM wiki!
+在光伏项目应用
